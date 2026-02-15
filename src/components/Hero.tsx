@@ -32,7 +32,7 @@ const Hero = () => {
           transition={{ duration: 0.8, delay: 0.3 }}
           className="inline-block font-body text-primary-foreground text-sm tracking-[0.3em] uppercase mb-6"
         >
-          California Interior Design
+          Architectural & Interior Design Firm
         </motion.span>
 
         <motion.h1

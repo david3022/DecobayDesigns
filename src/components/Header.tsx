@@ -16,11 +16,14 @@ const Header = () => {
   }, []);
 
   const navLinks = [
-    { name: 'Home', href: '#home' },
-    { name: 'About', href: '#about' },
-    { name: 'Portfolio', href: '#portfolio' },
+    { name: 'Architectural Designs', href: '#home' },
+    { name: 'Interior Designs ', href: '#about' },
+    { name: 'Residential', href: '#portfolio' },
     { name: 'Services', href: '#services' },
-    { name: 'Contact', href: '#contact' },
+    { name: 'Virtual Design', href: '#contact' },
+    {name:'HikeQ'},
+    
+
   ];
 
   return (
@@ -44,7 +47,7 @@ const Header = () => {
             <img
               src={logo}
               alt="Decobay Interiors"
-              className="h-12 md:h-14 w-auto"
+              className="h-18 md:h-20 w-auto"
             />
           </motion.a>
 
